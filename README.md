@@ -23,7 +23,7 @@ Add `curved_toggle_tabs` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  curved_toggle_tabs: ^0.0.1
+  curved_toggle_tabs: ^0.0.3
 ```
 
 ```bash
@@ -91,4 +91,3 @@ CurveToggleTabs(
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-

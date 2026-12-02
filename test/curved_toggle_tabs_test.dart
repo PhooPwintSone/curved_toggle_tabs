@@ -1,6 +1,6 @@
 import 'package:curved_toggle_tabs/curved_toggle_tabs.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   testWidgets('CurveToggleTabs switches between first and second tab', (

@@ -1,5 +1,5 @@
 import 'package:curved_toggle_tabs/src/curved_tab_painter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CurveToggleTabs extends StatefulWidget {
   /// Title for the left tab

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CurveTabPainter extends CustomPainter {
   /// 0.0 = First Tab Active, 1.0 = Second Tab Active

@@ -1,5 +1,5 @@
 import 'package:curved_toggle_tabs/curved_toggle_tabs.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   runApp(const MyApp());
